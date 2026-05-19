@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>El Basketball</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Poppins', sans-serif;
+background:#0a0f1f;
+color:white;
+overflow-x:hidden;
+}
+
+.hero{
+height:100vh;
+background:linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.8));
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero-content{
+width:100%;
+}
+
+.hero h1{
+font-family:'Bebas Neue', sans-serif;
+font-size:120px;
+letter-spacing:6px;
+color:#ff7b00;
+text-shadow:0 0 25px rgba(255,123,0,.8);
+}
+
+.hero p{
+font-size:24px;
+margin-top:10px;
+color:#e5e7eb;
+}
+
+.image-space{
+width:90%;
+height:450px;
+margin:40px auto;
+display:block;
+border-radius:25px;
+object-fit:cover;
+border:4px solid #ff7b00
+box-shadow:0 0 25px rgba(255,123,0,.5);
+}
+
+section{
+padding:80px 10%;
+}
+
+.title{
+font-family:'Bebas Neue', sans-serif;
+font-size:55px;
+color:#ff7b00;
+margin-bottom:25px;
+letter-spacing:3px;
+}
+
+.info-box{
+background:rgba(255,255,255,0.05);
+padding:35px;
+border-radius:25px;
+backdrop-filter:blur(10px);
+box-shadow:0 0 25px rgba(0,0,0,.4);
+}
+
+.info-box p{
+line-height:1.9;
+font-size:18px;
+color:#d1d5db;
+}
+
+.players{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+background:#111827;
+border-radius:25px;
+padding:25px;
+box-shadow:0 0 20px rgba(0,0,0,.5);
+transition:.4s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.card h2{
+color:#ff7b00;
+margin-bottom:15px;
+font-size:30px;
+}
+
+.card p{
+color:#d1d5db;
+line-height:1.7;
+}
+
+.rules{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.rule{
+background:linear-gradient(145deg,#1e293b,#111827);
+padding:30px;
+border-radius:20px;
+border-left:6px solid #ff7b00;
+}
+
+.rule h3{
+color:#ff7b00;
+margin-bottom:10px;
+font-size:25px;
+}
+
+.rule p{
+color:#d1d5db;
+line-height:1.7;
+}
+
+footer{
+background:#020617;
+padding:35px;
+text-align:center;
+color:#9ca3af;
+margin-top:40px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header class="hero">
+
+<div class="hero-content">
+
+<h1>EL BASKETBALL</h1>
+
+<p>
+Historia, reglas, leyendas y pasión por el deporte más emocionante del mundo 🏀🔥
+</p>
+
+<img src="basketball.png"
+class="image-space">
+
+</div>
+
+</header>
+
+<section>
+
+<h1 class="title">¿QUÉ ES EL BASKETBALL?</h1>
+
+<div class="info-box">
+
+<p>
+
+El basketball es un deporte de equipo donde dos conjuntos de cinco jugadores 
+compiten para anotar puntos encestando un balón en la canasta del rival. 
+Es uno de los deportes más populares y emocionantes del mundo gracias a 
+su velocidad, intensidad y espectaculares jugadas.
+
+<br><br>
+
+Este deporte fue creado en el año <b>1891</b> por 
+<b>James Naismith</b>, un profesor canadiense de educación física. 
+La idea surgió cuando necesitaba inventar un juego que sus alumnos 
+pudieran practicar bajo techo durante el invierno.
+
+<br><br>
+
+El primer partido de basketball se jugó con una pelota de fútbol 
+y unas canastas de duraznos colocadas en las paredes del gimnasio. 
+Con el paso del tiempo el deporte evolucionó hasta convertirse en 
+uno de los más famosos del planeta, especialmente gracias a ligas 
+como la NBA.
+
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<h1 class="title">MEJORES JUGADORES DE LA HISTORIA</h1>
+
+<div class="players">
+
+<div class="card">
+
+<h2>Michael Jordan</h2>
+
+<p>
+Considerado por muchos el mejor jugador de todos los tiempos. 
+Michael Jordan ganó 6 campeonatos de la NBA con los Chicago Bulls 
+y revolucionó el basketball gracias a su talento, liderazgo y mentalidad competitiva.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>LeBron James</h2>
+
+<p>
+LeBron James es uno de los jugadores más completos de la historia. 
+Destaca por su fuerza, inteligencia y capacidad para dominar todas 
+las áreas del juego.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Kobe Bryant</h2>
+
+<p>
+Kobe Bryant fue una leyenda de Los Angeles Lakers. 
+Es recordado por su disciplina, su famosa Mentalidad Mamba 
+y sus increíbles actuaciones en la cancha.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h1 class="title">REGLAS BÁSICAS DEL BASKETBALL</h1>
+
+<div class="rules">
+
+<div class="rule">
+
+<h3>⛹️ Botar el balón</h3>
+
+<p>
+Los jugadores deben botar el balón mientras avanzan por la cancha. 
+Si caminan sin driblar, se marca una violación llamada pasos.
+</p>
+
+</div>
+
+<div class="rule">
+
+<h3>🏀 Encestar</h3>
+
+<p>
+Cada canasta vale puntos dependiendo de la distancia desde donde se lance el balón.
+</p>
+
+</div>
+
+<div class="rule">
+
+<h3>🚫 Faltas</h3>
+
+<p>
+No se permite empujar, golpear o sujetar a los rivales. 
+Las faltas excesivas pueden provocar tiros libres o expulsiones.
+</p>
+
+</div>
+
+<div class="rule">
+
+<h3>⏱ Tiempo</h3>
+
+<p>
+Un partido profesional se divide en 4 cuartos y el equipo con más puntos gana.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+Página creada sobre el Basketball 🏀🔥
+
+</footer>
+
+</body>
+</html>
